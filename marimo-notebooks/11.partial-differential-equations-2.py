@@ -238,7 +238,7 @@ def ex_14_02():
 
 @app.cell(hide_code=True)
 def check_14_2():
-    check_answers(u=u, v=v, key="answer_14_2")
+    check_answers(u=u, v=v, key="answer_14_2", first=250)
 
 
 @app.cell(hide_code=True)

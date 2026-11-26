@@ -197,7 +197,7 @@ def check_call(src: str):
     if not src.startswith("check_answers("):
         return None
     call = ast.parse(src).body[0].value
-    labels = [kw.arg for kw in call.keywords if kw.arg not in ("key", "start", "when")]
+    labels = [kw.arg for kw in call.keywords if kw.arg not in ("key", "start", "when", "first")]
     const = {kw.arg: kw.value.value for kw in call.keywords
              if kw.arg in ("key", "start") and isinstance(kw.value, ast.Constant)}
     return labels, const["key"], const.get("start", 1)

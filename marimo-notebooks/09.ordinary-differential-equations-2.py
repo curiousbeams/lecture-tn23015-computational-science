@@ -413,9 +413,9 @@ def sol_12_05():
         return [v, -g_sol5]
     vi_sol5 = 1
     sol_sol5 = solve_ivp(dydt_sol5, (0,100), [0,vi_sol5], events=myevent_sol5)
-    t_f_sol5 = sol_sol5.t_events[0][0]
+    t_f_sol5 = sol_sol5.t_events[0]
 
-    print("An initial velocity of 1 m/s gave a total time of %f seconds" % t_f_sol5)
+    print("An initial velocity of 1 m/s gave a total time of %f seconds" % t_f_sol5[0])
 
     t_f_sol5 = t_f_sol5
 
@@ -589,9 +589,9 @@ def sol_12_07():
         return [v, -g_sol7 - C_sol7*v**3/np.abs(v)/m_sol7]
     vi_sol7 = 1
     sol_sol7 = solve_ivp(dydt2_sol7, (0,100), [0,vi_sol7], events=myevent_sol7)
-    t_f_sol7 = sol_sol7.t_events[0][0]
+    t_f_sol7 = sol_sol7.t_events[0]
 
-    print("An initial velocity of 1 m/s gave a total time of %f seconds" % t_f_sol7)
+    print("An initial velocity of 1 m/s gave a total time of %f seconds" % t_f_sol7[0])
 
     t_f_sol7 = t_f_sol7
 
